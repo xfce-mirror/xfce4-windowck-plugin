@@ -1,0 +1,201 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-windowck-plugin package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Richard Neville, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce-panel-plugins.xfce4-windowck-plugin\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-11 01:01+0100\n"
+"PO-Revision-Date: 2022-04-20 11:58+0000\n"
+"Last-Translator: Richard Neville, 2026\n"
+"Language-Team: Latin (https://app.transifex.com/xfce/teams/16840/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: common/wck-plugin.c:169
+msgid "translator-credits"
+msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
+
+#: common/wck-plugin.c:177
+msgid "_Refresh"
+msgstr "Renovā"
+
+#: common/wck-plugin.c:214
+msgid "Help"
+msgstr "Auxilium"
+
+#: common/wck-plugin.c:215
+msgid "_Close"
+msgstr "_Claude"
+
+#: common/wck-plugin.c:258
+#, c-format
+msgid "Unable to open the following url: %s"
+msgstr "URL sequēns aperīrī nōn potest: %s"
+
+#: panel-plugin/buttons/wckbuttons-dialogs.c:335
+msgid "Directory"
+msgstr "Directōrium"
+
+#: panel-plugin/buttons/wckbuttons-dialogs.c:337
+msgid "Themes usable"
+msgstr "Thēma ūsābilis"
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:32
+#: panel-plugin/menu/wckmenu-dialogs.glade:32
+#: panel-plugin/title/wcktitle-dialogs.glade:66
+msgid "Control maximized windows."
+msgstr ""
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:46
+#: panel-plugin/menu/wckmenu-dialogs.glade:46
+#: panel-plugin/title/wcktitle-dialogs.glade:80
+msgid "Control active windows."
+msgstr ""
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:61
+msgid "Show the buttons on desktop."
+msgstr "Ostende bullās in mēnsā."
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:65
+msgid "Clicking the close button on the desktop causes log out."
+msgstr ""
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:76
+#: panel-plugin/menu/wckmenu-dialogs.glade:75
+#: panel-plugin/title/wcktitle-dialogs.glade:109
+msgid "Ignore Windows from other monitors"
+msgstr ""
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:94
+#: panel-plugin/menu/wckmenu-dialogs.glade:93
+#: panel-plugin/title/wcktitle-dialogs.glade:127
+msgid "<b>Behaviour</b>"
+msgstr "<b>Modus operandī</b>"
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:123
+msgid "Get in sync with the window manager theme."
+msgstr ""
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:167
+msgid "Button layout:"
+msgstr "Dispositiō bullārum:"
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:180
+msgid ""
+"Put the buttons id in the desired order.\n"
+"Example: [HMC]\n"
+"H=Hide, M=Maximize/unMaximize, C=Close"
+msgstr ""
+
+#: panel-plugin/buttons/wckbuttons-dialogs.glade:209
+#: panel-plugin/menu/wckmenu-dialogs.glade:141
+#: panel-plugin/title/wcktitle-dialogs.glade:441
+msgid "<b>Appearance</b>"
+msgstr "<b>Aspectus</b>"
+
+#: panel-plugin/buttons/wckbuttons.desktop.in:5
+msgid "Window Header - Buttons"
+msgstr "Titlus Fenestrae - Bullae"
+
+#: panel-plugin/buttons/wckbuttons.desktop.in:6
+msgid "Put the maximized window buttons on the panel."
+msgstr ""
+
+#: panel-plugin/menu/wckmenu-dialogs.glade:61
+#: panel-plugin/title/wcktitle-dialogs.glade:95
+msgid "Show the plugin on desktop."
+msgstr "Ostende insterum in mēnsā."
+
+#: panel-plugin/menu/wckmenu-dialogs.glade:122
+msgid "Show the window Icon."
+msgstr "Ostende fenestram īcōnis."
+
+#: panel-plugin/menu/wckmenu.desktop.in:5
+msgid "Window Header - Menu"
+msgstr "Titlus Fenestrae - Index"
+
+#: panel-plugin/menu/wckmenu.desktop.in:6
+msgid "Put the maximized window menu on the panel."
+msgstr ""
+
+#: panel-plugin/title/wcktitle-dialogs.glade:12
+msgid "at most"
+msgstr ""
+
+#: panel-plugin/title/wcktitle-dialogs.glade:15
+msgid "fixed to"
+msgstr ""
+
+#: panel-plugin/title/wcktitle-dialogs.glade:18
+msgid "expand"
+msgstr ""
+
+#: panel-plugin/title/wcktitle-dialogs.glade:29
+msgid "left"
+msgstr "sinister"
+
+#: panel-plugin/title/wcktitle-dialogs.glade:32
+msgid "center"
+msgstr "medius"
+
+#: panel-plugin/title/wcktitle-dialogs.glade:35
+msgid "right"
+msgstr "dexter"
+
+#: panel-plugin/title/wcktitle-dialogs.glade:164
+msgid "Width:"
+msgstr "Lātitūdō:"
+
+#: panel-plugin/title/wcktitle-dialogs.glade:215
+msgid "chars"
+msgstr "litterae"
+
+#: panel-plugin/title/wcktitle-dialogs.glade:244
+msgid "Padding:"
+msgstr ""
+
+#: panel-plugin/title/wcktitle-dialogs.glade:274
+msgid "pixels"
+msgstr "pixela"
+
+#: panel-plugin/title/wcktitle-dialogs.glade:295
+msgid "Show the full title name"
+msgstr "Ostende plenum nōmen titlī"
+
+#: panel-plugin/title/wcktitle-dialogs.glade:309
+msgid "Display the title in two lines"
+msgstr ""
+
+#: panel-plugin/title/wcktitle-dialogs.glade:323
+msgid "Sync the font with the window manager."
+msgstr ""
+
+#: panel-plugin/title/wcktitle-dialogs.glade:347
+msgid "Title font:"
+msgstr "Typus titlī:"
+
+#: panel-plugin/title/wcktitle-dialogs.glade:375
+msgid "Subtitle font:"
+msgstr ""
+
+#: panel-plugin/title/wcktitle-dialogs.glade:403
+msgid "Alignment:"
+msgstr ""
+
+#: panel-plugin/title/wcktitle.desktop.in:5
+msgid "Window Header - Title"
+msgstr "Titlus Fenestrae - Titlus"
+
+#: panel-plugin/title/wcktitle.desktop.in:6
+msgid "Put the maximized window title on the panel."
+msgstr ""
