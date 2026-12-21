@@ -27,7 +27,7 @@ msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
 
 #: common/wck-plugin.c:177
 msgid "_Refresh"
-msgstr "Renovā"
+msgstr "_Renovā"
 
 #: common/wck-plugin.c:214
 msgid "Help"
@@ -48,19 +48,19 @@ msgstr "Directōrium"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.c:337
 msgid "Themes usable"
-msgstr "Thēma ūsābilis"
+msgstr "Themata ūsābilia"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:32
 #: panel-plugin/menu/wckmenu-dialogs.glade:32
 #: panel-plugin/title/wcktitle-dialogs.glade:66
 msgid "Control maximized windows."
-msgstr ""
+msgstr "Administrā fenestrās amplificātās."
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:46
 #: panel-plugin/menu/wckmenu-dialogs.glade:46
 #: panel-plugin/title/wcktitle-dialogs.glade:80
 msgid "Control active windows."
-msgstr ""
+msgstr "Administrā fenestrās āctuōsās."
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:61
 msgid "Show the buttons on desktop."
@@ -68,13 +68,13 @@ msgstr "Ostende bullās in mēnsā."
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:65
 msgid "Clicking the close button on the desktop causes log out."
-msgstr ""
+msgstr "Cum bullam claudendī in mēnsā premis, sessiō terminātur."
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:76
 #: panel-plugin/menu/wckmenu-dialogs.glade:75
 #: panel-plugin/title/wcktitle-dialogs.glade:109
 msgid "Ignore Windows from other monitors"
-msgstr ""
+msgstr "Neglege fenestrās in aliīs monitōriīs"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:94
 #: panel-plugin/menu/wckmenu-dialogs.glade:93
@@ -84,7 +84,7 @@ msgstr "<b>Modus operandī</b>"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:123
 msgid "Get in sync with the window manager theme."
-msgstr ""
+msgstr "Adhibe thema administrātōris fenestrārum."
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:167
 msgid "Button layout:"
@@ -96,6 +96,9 @@ msgid ""
 "Example: [HMC]\n"
 "H=Hide, M=Maximize/unMaximize, C=Close"
 msgstr ""
+"Dispōne ID bullārum eō ordine quem cupīs.\n"
+"Exemplum: [HMC]\n"
+"H=Cēlā, M=Amplificā/Restitue, C=Claude"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:209
 #: panel-plugin/menu/wckmenu-dialogs.glade:141
@@ -105,52 +108,52 @@ msgstr "<b>Aspectus</b>"
 
 #: panel-plugin/buttons/wckbuttons.desktop.in:5
 msgid "Window Header - Buttons"
-msgstr "Titlus Fenestrae - Bullae"
+msgstr "Sēptum titulī – bullae"
 
 #: panel-plugin/buttons/wckbuttons.desktop.in:6
 msgid "Put the maximized window buttons on the panel."
-msgstr ""
+msgstr "Pōne bullās fenestrae amplificātae in tabulā."
 
 #: panel-plugin/menu/wckmenu-dialogs.glade:61
 #: panel-plugin/title/wcktitle-dialogs.glade:95
 msgid "Show the plugin on desktop."
-msgstr "Ostende insterum in mēnsā."
+msgstr "Ostende īnsertum in mēnsā."
 
 #: panel-plugin/menu/wckmenu-dialogs.glade:122
 msgid "Show the window Icon."
-msgstr "Ostende fenestram īcōnis."
+msgstr "Ostende īconem fenestrae."
 
 #: panel-plugin/menu/wckmenu.desktop.in:5
 msgid "Window Header - Menu"
-msgstr "Titlus Fenestrae - Index"
+msgstr "Sēptum titulī – index"
 
 #: panel-plugin/menu/wckmenu.desktop.in:6
 msgid "Put the maximized window menu on the panel."
-msgstr ""
+msgstr "Pōne indicem fenestrae amplificātae in tabulā."
 
 #: panel-plugin/title/wcktitle-dialogs.glade:12
 msgid "at most"
-msgstr ""
+msgstr "ad summum"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:15
 msgid "fixed to"
-msgstr ""
+msgstr "fīxa ad"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:18
 msgid "expand"
-msgstr ""
+msgstr "extende"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:29
 msgid "left"
-msgstr "sinister"
+msgstr "ad sinistram"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:32
 msgid "center"
-msgstr "medius"
+msgstr "in mediō"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:35
 msgid "right"
-msgstr "dexter"
+msgstr "ad dextram"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:164
 msgid "Width:"
@@ -158,11 +161,11 @@ msgstr "Lātitūdō:"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:215
 msgid "chars"
-msgstr "litterae"
+msgstr "signa"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:244
 msgid "Padding:"
-msgstr ""
+msgstr "Spatium internum:"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:274
 msgid "pixels"
@@ -170,32 +173,32 @@ msgstr "pixela"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:295
 msgid "Show the full title name"
-msgstr "Ostende plenum nōmen titlī"
+msgstr "Ostende titulum integrum"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:309
 msgid "Display the title in two lines"
-msgstr ""
+msgstr "Ostende titulum in duābus līneīs"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:323
 msgid "Sync the font with the window manager."
-msgstr ""
+msgstr "Adhibe typum administrātōris fenestrārum."
 
 #: panel-plugin/title/wcktitle-dialogs.glade:347
 msgid "Title font:"
-msgstr "Typus titlī:"
+msgstr "Typus titulī:"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:375
 msgid "Subtitle font:"
-msgstr ""
+msgstr "Typus subtitulī:"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:403
 msgid "Alignment:"
-msgstr ""
+msgstr "Positiō textūs:"
 
 #: panel-plugin/title/wcktitle.desktop.in:5
 msgid "Window Header - Title"
-msgstr "Titlus Fenestrae - Titlus"
+msgstr "Sēptum titulī – titulus"
 
 #: panel-plugin/title/wcktitle.desktop.in:6
 msgid "Put the maximized window title on the panel."
-msgstr ""
+msgstr "Pōne titulum fenestrae amplificātae in tabulā."
