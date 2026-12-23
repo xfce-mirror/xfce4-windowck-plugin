@@ -1,3 +1,60 @@
+0.6.2 (2026-12-23)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- Add translators to about dialog
+- Use xfce_panel_gtk_show_about_dialog if available
+- wckbuttons: Set no-show-all on buttons
+- wckbuttons: Remove redundant GtkWidget.show calls
+- wckbuttons: Stop leaking prefs on reload
+- spacer: Drop references in before reload
+- Hide window menu before detaching
+- wckmenu: Fix GtkMenu leaks
+- Add wckspacer to reloadPlugins
+- buttons: Fix string leak
+- menu: Fix two string leaks
+- Fix four WckConf leaks
+- gobject-linter: Fix unnecessary_null_check
+- spacer: Fix double-free
+- spacer: Add spacer plugin
+- title: Fix two font-string leaks
+- Reset control window when needed
+- Replace GDK_CURRENT_TIME with event->time
+- title: Fix two string leaks
+- I18n: Update po/LINGUAS list
+- wcktitle: Consider minimized bit in window visibility test
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix strcmp_explicit_comparison
+- Do not compare gboolean to TRUE or FALSE
+- build: Bump min required versions
+- Replace libwnck with libxfce4windowing
+- I18n: Update po/LINGUAS list
+- title: Fix memory leak
+- Fix some memory leaks
+- Implement current-display-only window controlling
+- Fix removal of plugin at startup on wayland
+- Properly disconnect signal handlers on exit
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- README.md: Add uninstall info
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- Translation Updates:
+  Albanian, Basque, Bulgarian, Catalan, Chinese (China), Chinese
+  (Taiwan), Croatian, Czech, Danish, Dutch, English (Canada), English
+  (United Kingdom), Estonian, French, Galician, Georgian, German,
+  Greek, Hebrew, Indonesian, Interlingue, Italian, Japanese, Kazakh,
+  Korean, Lao, Latin, Latvian, Lithuanian, Malay, Norwegian Bokmål,
+  Occitan (post 1500), Polish, Portuguese, Portuguese (Brazil),
+  Romanian, Russian, Russian (Russia), Serbian, Slovak, Slovenian,
+  Spanish, Swedish, Thai, Turkish, Ukrainian, Uyghur, Vietnamese
+
 0.6.1 (2025-05-21)
 =====
 - common: Declare inline function static
