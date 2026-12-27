@@ -255,7 +255,7 @@ wck_configure_response (XfcePanelPlugin *plugin, GtkWidget *dialog, gint respons
 #endif
 
         if (G_UNLIKELY (!result))
-            g_warning (_("Unable to open the following url: %s"), PACKAGE_URL);
+            g_warning ("Unable to open the following url: %s", PACKAGE_URL);
     }
     else
     {
