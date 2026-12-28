@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Allan Nordhøy <epost@anotheragency.no>, 2022
 # Nick Schermer <nick@xfce.org>, 2022
 # heskjestad, 2025
 # Harald H. <haarektrans@gmail.com>, 2026
@@ -14,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-windowck-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-11-11 01:01+0100\n"
+"POT-Creation-Date: 2026-12-28 01:02+0100\n"
 "PO-Revision-Date: 2022-04-20 11:58+0000\n"
 "Last-Translator: Harald H. <haarektrans@gmail.com>, 2026\n"
 "Language-Team: Norwegian Bokmål (https://app.transifex.com/xfce/teams/16840/nb/)\n"
@@ -43,11 +42,6 @@ msgstr "Hjelp"
 #: common/wck-plugin.c:215
 msgid "_Close"
 msgstr "Lukk"
-
-#: common/wck-plugin.c:258
-#, c-format
-msgid "Unable to open the following url: %s"
-msgstr "Klarte ikke å åpne følgende URL: %s"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.c:335
 msgid "Directory"
