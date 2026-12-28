@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Dušan Kazik <prescott66@gmail.com>, 2022
 # Slavko <linux@slavino.sk>, 2022
 # 785411ef824cced88d3e197f5af1b61a_da6a977 <e5fae5b35c0c625157d991b31e113de3_956341>, 2025
 # Jose Riha <jose1711@gmail.com>, 2025
@@ -15,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-windowck-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-11-11 01:01+0100\n"
+"POT-Creation-Date: 2026-12-28 01:02+0100\n"
 "PO-Revision-Date: 2022-04-20 11:58+0000\n"
 "Last-Translator: Nick Schermer <nick@xfce.org>, 2026\n"
 "Language-Team: Slovak (https://app.transifex.com/xfce/teams/16840/sk/)\n"
@@ -40,11 +39,6 @@ msgstr "Pomoc"
 #: common/wck-plugin.c:215
 msgid "_Close"
 msgstr "_Zatvoriť"
-
-#: common/wck-plugin.c:258
-#, c-format
-msgid "Unable to open the following url: %s"
-msgstr "Nie je možné otvoriť nasledovnú url: %s"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.c:335
 msgid "Directory"
