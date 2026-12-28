@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-windowck-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-11-11 01:01+0100\n"
+"POT-Creation-Date: 2026-12-28 01:02+0100\n"
 "PO-Revision-Date: 2022-04-20 11:58+0000\n"
 "Last-Translator: Toni Estévez <toni.estevez@gmail.com>, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/xfce/teams/16840/es/)\n"
@@ -45,11 +45,6 @@ msgstr "Ayuda"
 #: common/wck-plugin.c:215
 msgid "_Close"
 msgstr "_Cerrar"
-
-#: common/wck-plugin.c:258
-#, c-format
-msgid "Unable to open the following url: %s"
-msgstr "No se puede abrir el URL siguiente: %s"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.c:335
 msgid "Directory"
